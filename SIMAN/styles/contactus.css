@@ -1,0 +1,37 @@
+
+@media (min-width: 768px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}}
+  .logo { 
+ 
+    background-color:rgb(168, 51, 56) ;
+    margin : 0 auto;
+    padding: 10px;}
+    
+.map-container{
+    margin: 0 auto;
+    padding:  0 auto;
+
+width: 40em;
+height: auto;
+display: flex;
+}
+
+.contact{
+
+
+ margin: 2em 0 0 0 ;
+    display: flex;
+    justify-content: center ; 
+    align-items: center; 
+;
+     max-height: auto;
+   padding: 0 auto;
+    color: rgb(168, 51, 56);
+
+    
+       font-family: "Merriweather", serif;
+}

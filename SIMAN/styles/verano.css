@@ -1,0 +1,78 @@
+
+
+@media (min-width: 768px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+}
+.logo { 
+
+    background-color: rgb(168, 51, 56);
+    margin : 0 auto;
+    padding: 10px;
+
+}
+ .navigation{
+  margin: 0 auto;
+margin-bottom: 2em;
+
+  font-size: 2em  ;
+    display: flex;
+    width: 55vw;
+    max-height: 5vh;
+    justify-content: space-around;
+    
+    transition: 0.5s;
+     background-color: rgb(168, 51, 56);
+ }
+.navigation:hover{
+color: rgb(151, 151, 197);
+scale: 1.2;
+text-decoration: underline;
+transition: all 0.5s;
+
+ }
+
+ .title1{
+
+  font-family: "Pacifico", cursive;
+  margin: 0 auto;
+  padding: 0 auto ;
+  text-align: center;
+  font-size: 3em;
+  color:blue ;
+text-shadow:  yellow .05em .05em;
+ }
+
+    
+
+.video{
+display: flex;
+margin: 0 auto;
+align-items: center;
+ justify-content: center;
+ width:  80vw;
+   padding: 3em 0 0 0 ;
+
+}
+iframe {
+    aspect-ratio: 16 / 9;
+    width: 100% !important;
+}
+
+.text{
+      
+ font-family: "Bebas Neue", sans-serif;
+  margin: 0 auto;
+
+  font-size: 3em;
+  max-width: 70vw;
+  text-align: center;
+;
+  color:blue ;
+text-shadow:  yellow .05em .05em;
+
+}
+

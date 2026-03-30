@@ -1,0 +1,119 @@
+/*  se ocupa copmo psedu clase para declarar variables
+en css uso comunn : colores fonts* se ocupa cpn var()*/
+:root{
+    --primary-color: #f30225;   
+}
+
+html{
+    margin: 0 ;
+    padding: 0  ;
+
+}
+
+body{   
+    background-image: url('../assets/images/background-adare-restaurant.jpg') ;
+    background-size: cover;
+    margin: 0 ;
+    padding: 0  ;
+}
+.container{
+    width: 80vw;
+
+   margin-left: auto; 
+    margin-right: auto;
+    text-align: center;
+}/*  esto es para ser mas especifico .container .heading */
+.container .heading{ 
+    
+    height: 20vh;    
+
+}
+.container .heading .navigation{
+    
+    
+    margin: 0 auto;
+    display: flex;
+    width: 35vw;
+    justify-content: space-around;
+}
+.container .heading .navigation .nav-item{
+    font-size: 1.2em ;
+    color: white;
+    text-decoration: none;
+    margin-top: 3vh;
+    font-family: "Felipa", serif;
+transition: all 0.5s;
+}
+.container .heading .navigation .nav-item:hover{
+color: rgb(151, 151, 197);
+scale: 1.2;
+text-decoration: underline;
+transition: all 0.5s;
+}
+.container .main-container {
+    
+    margin-top: 20vh;
+   
+}
+.container .main-container .main-text {
+color:  white ;
+font-size: 3em;
+  font-family: "Amarante", serif;   
+transition: all 0.5s;
+
+
+
+ ;
+}
+/* tambien en vez  de activar  un hover o un pseudo clase se pued eponer &*/
+.container .main-container .main-text:hover{
+text-shadow: 0.1em 0.08em red;
+transition: all 0.25s  ;
+ scale: 1.1;
+
+;
+.container .main-container .main-text::after{
+    content: "❤️" ;
+}
+}
+
+
+.container .main-container .main-article{
+    
+    max-width: 30vw;
+    margin: 0  auto;
+     ;
+    
+
+}
+
+.container .main-container .p{
+color: rgba(255, 252, 252, 0.827) ;
+font-size: 1.1em;
+font-family: "Italiana", sans-serif;
+
+text-shadow: 0.1em  0.1em black;
+font-weight: 600 ;
+
+}
+.container .main-container .p .last-word   {
+    text-shadow: 0.1em 0.1em red;
+}
+
+.container .main-container .map-container{
+ 
+   margin: 0 auto  ;
+
+
+}
+.container .main-container .map-container .maps{
+height: 40vh;
+width: 50vw ;
+
+}
+.footer-a{
+    /*border:  2px solid white ;*/
+    color: rgba(240, 248, 255, 0.275);
+margin-top:  10vh;
+}
+

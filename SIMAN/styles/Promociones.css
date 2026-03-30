@@ -1,0 +1,120 @@
+@media (min-width: 900px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 3 / span 6;}
+  .footer {grid-area: 4 / span 6;} }
+  
+  .logo { 
+
+    background-color: rgb(168, 51, 56);
+    margin : 0 auto;
+    padding: 10px;
+    
+}
+
+
+@media only screen and (min-width: 900px) {
+.container {
+
+    display: grid;
+    grid-template-columns: auto auto  auto;
+    gap: 1 em;
+    max-width: 100vw;
+
+    margin: 3em 0 0 6em ;
+    padding-top: 2em;
+  }}
+ 
+
+
+@media only screen and (min-width: 768px){
+.container .product2{
+    border: 2px solid rgb(168, 51, 56);
+    width: 20vw ; 
+    padding: 1 em;
+  margin:  1em 2em 3em 1em ;
+    display: block;
+justify-content: contents;
+transition: all 0.5S;  
+  
+}}
+.container .buy-button{
+    padding-top:  2em ;
+      display: flex;
+    justify-content: center ; 
+    align-items: center; 
+
+}
+.container .product2:hover{
+scale: 1.2;
+transition: all 0.5s;
+}
+
+
+.container .product2 .pic2{
+    display: flex;
+    width: 10em;
+  
+    margin: 0 auto;
+
+   
+
+}
+
+
+.container .product2 .title2{
+    margin-top: 2em;
+    display: flex;
+    justify-content: center ; 
+    align-items: center; 
+     max-width:  100% ;
+     max-height: auto;
+     padding-left: 2 em ;
+    color: rgb(168, 51, 56);
+    
+       font-family: "Merriweather", serif;
+       font-weight: 600;
+     
+}
+.container .product2 .price{
+      text-decoration: line-through;
+    display: flex;
+    justify-content: center ; 
+    align-items: center; 
+     max-width:  100% ;
+     max-height: auto;
+     padding-left: 2 em ;
+    color: rgb(168, 51, 56);
+    
+       font-family: "Merriweather", serif;
+
+}
+
+.price2{   display: flex;
+    justify-content: center ; 
+    align-items: center; 
+     max-width:  100% ;
+     max-height: auto;
+     padding-left: 2 em ;
+     color: red;
+     text-shadow: black 0.02em 0.02em ;
+
+}
+.container .product2 .details2{
+
+    margin-top: 2em;
+    display: flex;
+       color: rgb(168, 51, 56);
+    align-items: center; 
+     max-width:  9 em;
+     padding-left: 2 em ;
+font-family: "Merriweather", serif;
+     
+
+}
+.footing{
+
+    margin: 0 auto;
+   
+} 
